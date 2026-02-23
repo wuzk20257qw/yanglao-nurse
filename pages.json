@@ -1,0 +1,182 @@
+{
+  "pages": [
+    {
+      "path": "pages/login/index",
+      "style": {
+        "navigationBarTitleText": "登录",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/index/index",
+      "style": {
+        "navigationBarTitleText": "护理助手",
+        "enablePullDownRefresh": true
+      }
+    },
+    {
+      "path": "pages/elder/list",
+      "style": {
+        "navigationBarTitleText": "老人列表"
+      }
+    },
+    {
+      "path": "pages/elder/detail",
+      "style": {
+        "navigationBarTitleText": "老人详情"
+      }
+    },
+    {
+      "path": "pages/health/input",
+      "style": {
+        "navigationBarTitleText": "健康数据录入"
+      }
+    },
+    {
+      "path": "pages/health/trend",
+      "style": {
+        "navigationBarTitleText": "健康趋势"
+      }
+    },
+    {
+      "path": "pages/task/list",
+      "style": {
+        "navigationBarTitleText": "护理任务"
+      }
+    },
+    {
+      "path": "pages/task/detail",
+      "style": {
+        "navigationBarTitleText": "任务详情"
+      }
+    },
+    {
+      "path": "pages/medication/list",
+      "style": {
+        "navigationBarTitleText": "用药管理"
+      }
+    },
+    {
+      "path": "pages/medication/record",
+      "style": {
+        "navigationBarTitleText": "用药记录"
+      }
+    },
+    {
+      "path": "pages/alarm/list",
+      "style": {
+        "navigationBarTitleText": "告警处理"
+      }
+    },
+    {
+      "path": "pages/alarm/detail",
+      "style": {
+        "navigationBarTitleText": "告警详情"
+      }
+    },
+    {
+      "path": "pages/prediction/list",
+      "style": {
+        "navigationBarTitleText": "预测预警"
+      }
+    },
+    {
+      "path": "pages/prediction/detail",
+      "style": {
+        "navigationBarTitleText": "预测详情"
+      }
+    },
+    {
+      "path": "pages/prediction/assessment",
+      "style": {
+        "navigationBarTitleText": "综合健康评估"
+      }
+    },
+    {
+      "path": "pages/meal/record",
+      "style": {
+        "navigationBarTitleText": "餐饮记录"
+      }
+    },
+    {
+      "path": "pages/activity/list",
+      "style": {
+        "navigationBarTitleText": "活动管理"
+      }
+    },
+    {
+      "path": "pages/schedule/list",
+      "style": {
+        "navigationBarTitleText": "排班管理"
+      }
+    },
+    {
+      "path": "pages/shift/handover",
+      "style": {
+        "navigationBarTitleText": "交接班"
+      }
+    },
+    {
+      "path": "pages/statistics/work",
+      "style": {
+        "navigationBarTitleText": "工作量统计"
+      }
+    },
+    {
+      "path": "pages/message/list",
+      "style": {
+        "navigationBarTitleText": "消息中心"
+      }
+    },
+    {
+      "path": "pages/mine/index",
+      "style": {
+        "navigationBarTitleText": "我的"
+      }
+    }
+  ],
+  "globalStyle": {
+    "navigationBarTextStyle": "black",
+    "navigationBarTitleText": "养老护理APP",
+    "navigationBarBackgroundColor": "#F8F8F8",
+    "backgroundColor": "#F8F8F8"
+  },
+  "tabBar": {
+    "color": "#999999",
+    "selectedColor": "#007AFF",
+    "backgroundColor": "#FFFFFF",
+    "borderStyle": "black",
+    "list": [
+      {
+        "pagePath": "pages/index/index",
+        "text": "首页",
+        "iconPath": "static/tabbar/home.png",
+        "selectedIconPath": "static/tabbar/home-active.png"
+      },
+      {
+        "pagePath": "pages/elder/list",
+        "text": "老人",
+        "iconPath": "static/tabbar/elder.png",
+        "selectedIconPath": "static/tabbar/elder-active.png"
+      },
+      {
+        "pagePath": "pages/task/list",
+        "text": "任务",
+        "iconPath": "static/tabbar/task.png",
+        "selectedIconPath": "static/tabbar/task-active.png"
+      },
+      {
+        "pagePath": "pages/alarm/list",
+        "text": "告警",
+        "iconPath": "static/tabbar/alarm.png",
+        "selectedIconPath": "static/tabbar/alarm-active.png"
+      },
+      {
+        "pagePath": "pages/mine/index",
+        "text": "我的",
+        "iconPath": "static/tabbar/mine.png",
+        "selectedIconPath": "static/tabbar/mine-active.png"
+      }
+    ]
+  }
+}
